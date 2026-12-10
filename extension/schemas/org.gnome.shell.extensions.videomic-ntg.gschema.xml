@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.videomic-ntg" path="/org/gnome/shell/extensions/videomic-ntg/">
+    <key name="restore-monitor" type="b">
+      <default>true</default>
+      <summary>Re-apply the saved monitor switch and level when the microphone starts</summary>
+    </key>
+    <key name="monitor-enabled" type="b">
+      <default>true</default>
+      <summary>Monitor switch position last chosen in the menu</summary>
+    </key>
+    <key name="monitor-level" type="i">
+      <range min="-1" max="100"/>
+      <default>-1</default>
+      <summary>Monitor level last chosen in the menu; -1 means none has been chosen yet</summary>
+    </key>
+  </schema>
+</schemalist>

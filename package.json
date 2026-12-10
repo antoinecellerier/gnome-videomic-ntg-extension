@@ -1,0 +1,15 @@
+{
+  "name": "gnome-videomic-ntg-extension",
+  "private": true,
+  "type": "module",
+  "description": "Lint harness for the VideoMic NTG Controls GNOME Shell extension. Not published to npm; not shipped in the extension zip.",
+  "scripts": {
+    "lint": "eslint extension tests eslint.config.js",
+    "test": "gjs -m tests/protocol.test.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0"
+  }
+}

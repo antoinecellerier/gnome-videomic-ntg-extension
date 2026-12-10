@@ -1,0 +1,13 @@
+.ntg-title {
+    font-weight: bold;
+}
+
+.ntg-detail {
+    font-size: 0.9em;
+    opacity: 0.7;
+}
+
+.ntg-level-value {
+    min-width: 4em;
+    text-align: right;
+}

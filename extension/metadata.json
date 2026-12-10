@@ -1,0 +1,8 @@
+{
+  "uuid": "videomic-ntg@cellerier.net",
+  "name": "VideoMic NTG Controls",
+  "description": "Pad, high-pass filter, high-frequency boost, safety channel and direct monitor of a RØDE VideoMic NTG, from the top panel while the microphone is plugged in. Unofficial; not affiliated with RØDE.",
+  "shell-version": ["51"],
+  "url": "https://github.com/antoinecellerier/gnome-videomic-ntg-extension",
+  "settings-schema": "org.gnome.shell.extensions.videomic-ntg"
+}
